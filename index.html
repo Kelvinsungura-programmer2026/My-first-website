@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Teku Innovation Hub | Innovating Tomorrow</title>
+
+    <meta name="description"
+        content="Teku Innovation Hub is an innovation community bringing creative minds together to build technology solutions for community challenges.">
+
+    <meta name="keywords"
+        content="Technology, Innovation, Software Development, Tanzania, Teku Community">
+
+    <meta name="author" content="Teku Innovation Hub">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                Teku<span>Hub.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#team">Our Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" class="theme-btn"
+                aria-label="Toggle dark mode">
+                🌙
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- SEARCH BAR -->
+    <section class="search-section">
+
+        <h2>Explore Our Innovation Hub</h2>
+
+        <div class="search-box">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search projects, team, innovation..."
+                aria-label="Search website">
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+        <div id="searchResults" class="search-results"
+            aria-live="polite"></div>
+
+    </section>
+
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero searchable">
+
+        <div class="hero-content">
+
+            <h1>
+                Welcome to <span>Teku Innovation Hub</span>
+            </h1>
+
+            <p>
+                Innovating Tomorrow, Today.
+                We bring creative minds together to use technology
+                to solve community challenges.
+            </p>
+
+            <a href="#about" class="main-btn">
+                Discover More
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section searchable">
+
+        <h2>About Our Community</h2>
+
+        <p class="section-description">
+            Teku Innovation Hub is a community of creative thinkers,
+            developers and technology enthusiasts working together
+            to create innovative digital solutions.
+        </p>
+
+        <div class="about-grid">
+
+            <div class="info-card">
+                <h3>Our Mission</h3>
+                <p>
+                    To use technology and creativity to solve
+                    real-world problems.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>Our Vision</h3>
+                <p>
+                    To become a leading community of technology
+                    innovators and problem solvers.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>Our Values</h3>
+                <p>
+                    Creativity, teamwork, innovation and excellence.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section searchable">
+
+        <h2>Our Innovation Projects</h2>
+
+        <p class="section-description">
+            We explore technology ideas and develop solutions
+            that can improve our communities.
+        </p>
+
+        <div class="project-grid">
+
+            <div class="project-card searchable">
+                <div class="project-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>
+                    Creating modern and responsive websites
+                    for businesses and communities.
+                </p>
+            </div>
+
+            <div class="project-card searchable">
+                <div class="project-icon">📱</div>
+                <h3>Mobile Applications</h3>
+                <p>
+                    Developing mobile solutions to make
+                    everyday activities easier.
+                </p>
+            </div>
+
+            <div class="project-card searchable">
+                <div class="project-icon">🤖</div>
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    Exploring intelligent technologies
+                    to solve real-world problems.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEAM SECTION -->
+    <section id="team" class="section searchable">
+
+        <h2>Meet Our Team</h2>
+
+        <p class="section-description">
+            Meet the creative minds behind our innovation community.
+        </p>
+
+        <div class="team-grid">
+
+            <div class="team-card searchable">
+                <div class="member-avatar">👨‍💻</div>
+                <h3>First Name</h3>
+                <p>Team Leader</p>
+                <span>Leadership and Management</span>
+            </div>
+
+            <div class="team-card searchable">
+                <div class="member-avatar">👩‍💻</div>
+                <h3>Second Name</h3>
+                <p>Software Engineer</p>
+                <span>Software Development</span>
+            </div>
+
+            <div class="team-card searchable">
+                <div class="member-avatar">🎨</div>
+                <h3>Third Name</h3>
+                <p>UI/UX Designer</p>
+                <span>Design and Creativity</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section searchable">
+
+        <h2>Contact Us</h2>
+
+        <p class="section-description">
+            Have an idea, question or innovation project?
+            Get in touch with our community.
+        </p>
+
+        <form id="contactForm" class="contact-form">
+
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required>
+
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required>
+
+            <label for="subject">Subject</label>
+            <input
+                type="text"
+                id="subject"
+                placeholder="Enter message subject"
+                required>
+
+            <label for="message">Your Message</label>
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required></textarea>
+
+            <button type="submit" class="main-btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- NOTIFICATION -->
+    <div id="notification" class="notification"
+        role="status" aria-live="polite"></div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Teku Innovation Hub</h3>
+
+        <p>Innovating Tomorrow, Today.</p>
+
+        <p>
+            &copy; <span id="year"></span>
+            Teku Innovation Hub. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
