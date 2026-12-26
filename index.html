@@ -1,53 +1,73 @@
-
-<!DOCTYPE html>
+<!---- <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Teku Innovation Hub | Innovating Tomorrow</title>
-
-    <meta name="description"
-        content="Teku Innovation Hub is an innovation community bringing creative minds together to build technology solutions for community challenges.">
-
-    <meta name="keywords"
-        content="Technology, Innovation, Software Development, Tanzania, Teku Community">
-
-    <meta name="author" content="Teku Innovation Hub">
-
+    <title>Document</title>
     <link rel="stylesheet" href="style.css">
-
+    <script src="script.js" defer></script>
 </head>
+<body>
+    <h1>wellcome to javascript</h1>
+    <p>my first javascript program</p>
+    <button onclick="showMessage()">click me</button>
+</body>
+</html> -->
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VISION Group | tekuinnovation</title>
+  <link rel="icon"type="image/x-icon" href="Screenshot_20260122-101314~2.png">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+<script>
+function speakWelcome() {
+    let message = new SpeechSynthesisUtterance(
+        "Welcome to TEKU Innovation! We are happy to have you here."
+    );
+
+    message.lang = "en-US";
+    message.rate = 0.9;
+
+    speechSynthesis.speak(message);
+}
+</script>
+</head>
 <body>
 
-    <!-- NAVIGATION BAR -->
-    <header>
-        <nav class="navbar">
+<!-- TOP HEADER -->
+<div class="top-header">
 
-            <a href="#home" class="logo">
-                Teku<span>Hub.</span>
-            </a>
+    <a href="index.html" class="website-name">
+        <span class="cap-icon">🎓</span>
+        TEKU Innovation VISION GROUP.
+    </a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#team">Our Team</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <a href="mailto:info@tekuinnovation.or.tz"
+       class="email-link">
+        <i class="fa-solid fa-envelope"></i>
+        info@tekuinnovation.or.tz
+    </a>
 
-            <button id="themeToggle" class="theme-btn"
-                aria-label="Toggle dark mode">
-                🌙
-            </button>
+</div>
 
-        </nav>
-    </header>
+    <nav>
+  <a href="#home">Home</a>|
+  <a href="#about us">About us</a>|
+    <a href="#projects">Projects</a>|
+    <a href="#services">Services</a>|
+     <a href="#team">Team</a>|
+ <a href="#contact">Contact</a>|
+ </nav> 
 
 
-    <!-- SEARCH BAR -->
+
+
+  <!-- SEARCH BAR -->
     <section class="search-section">
 
         <h2>Explore Our Innovation Hub</h2>
@@ -67,75 +87,152 @@
         <div id="searchResults" class="search-results"
             aria-live="polite"></div>
 
-    </section>
+ <section><br><br>
+  
+  <div class="graduate-widget">
+ <img src="graduate-wave.gif" alt="Graduate welcoming visitor">
+</div>
 
 
-    <!-- HOME SECTION -->
-    <section id="home" class="hero searchable">
+<section class="student-hero">
 
-        <div class="hero-content">
+    <div class="hero-content">
 
-            <h1>
-                Welcome to <span>Teku Innovation Hub</span>
-            </h1>
+        <h1 class="welcome-heading">
+            <span id="welcomeFirst"></span><span id="welcomeSecond"></span><span class="typing-cursor">|</span>
+        </h1>
 
-            <p>
-                Innovating Tomorrow, Today.
+        <p class="hero-description">
+              Innovating Tomorrow, Today.
                 We bring creative minds together to use technology
                 to solve community challenges.
-            </p>
-
-            <a href="#about" class="main-btn">
-                Discover More
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="section searchable">
-
-        <h2>About Our Community</h2>
-
-        <p class="section-description">
-            Teku Innovation Hub is a community of creative thinkers,
-            developers and technology enthusiasts working together
-            to create innovative digital solutions.
         </p>
 
-        <div class="about-grid">
+        <a href="#about" class="hero-button">
+            Learn More <span>❯</span>
+        </a>
 
-            <div class="info-card">
-                <h3>Our Mission</h3>
-                <p>
-                    To use technology and creativity to solve
-                    real-world problems.
-                </p>
+    </div>
+
+</section>
+ <div class="slider">
+    <img id="slideImage" src="image1.png" alt="Picha ya 1" /><br>
+    <div class="marquee">
+  <p>Karibu kwenye tovuti yetu ya vision group! ili uweze kujifunza ujuzi na maarifa kuhusu teknolojia...</p>
+</div>
+    </div>
+  </div>
+  </section>
+
+
+    
+<!-- ABOUT US SECTION -->
+<section id="about" class="about-section">
+
+    <div class="about-heading">
+        <h2>About Us</h2>
+        <p>Discover Who We Are and What We Stand For</p>
+    </div>
+
+    <!-- WHO WE ARE -->
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="TEKU University Student Group Photo.png" alt="Our Organization">
+        </div>
+
+        <div class="about-description">
+            <h3>Who We Are</h3>
+
+            <p>
+                We are a dedicated and innovative organization
+                committed to promoting education, technology,
+                creativity and personal development.
+            </p>
+
+            <p>
+                Our goal is to create meaningful opportunities,
+                share knowledge and develop solutions that
+                positively impact individuals and communities.
+            </p>
+
+            <a href="#services" class="about-btn">
+                Explore Our Services
+            </a>
+        </div>
+
+    </div>
+
+    <!-- MISSION AND VISION -->
+    <div class="mission-vision">
+
+        <div class="about-card">
+            <div class="about-icon">🎯</div>
+            <h3>Our Mission</h3>
+            <p>
+                To empower individuals through knowledge,
+                innovation, collaboration and accessible
+                opportunities.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <div class="about-icon">🌍</div>
+            <h3>Our Vision</h3>
+            <p>
+                To become a recognized organization that
+                inspires excellence, creativity and positive
+                change in society.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <div class="about-icon">⭐</div>
+            <h3>Our Core Values</h3>
+            <p>
+                Integrity, teamwork, accountability,
+                innovation and excellence guide everything
+                we do.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- OUR OBJECTIVES -->
+    <div class="objectives">
+
+        <h3>Our Objectives</h3>
+
+        <div class="objectives-grid">
+
+            <div class="objective-item">
+                <span>01</span>
+                <p>Promote quality education and knowledge sharing.</p>
             </div>
 
-            <div class="info-card">
-                <h3>Our Vision</h3>
-                <p>
-                    To become a leading community of technology
-                    innovators and problem solvers.
-                </p>
+            <div class="objective-item">
+                <span>02</span>
+                <p>Encourage creativity and technological innovation.</p>
             </div>
 
-            <div class="info-card">
-                <h3>Our Values</h3>
-                <p>
-                    Creativity, teamwork, innovation and excellence.
-                </p>
+            <div class="objective-item">
+                <span>03</span>
+                <p>Support personal and professional development.</p>
+            </div>
+
+            <div class="objective-item">
+                <span>04</span>
+                <p>Build strong partnerships and collaborations.</p>
             </div>
 
         </div>
 
-    </section>
+    </div>
+
+</section>
 
 
-    <!-- PROJECTS SECTION -->
+     <!-- PROJECTS SECTION -->
     <section id="projects" class="section searchable">
 
         <h2>Our Innovation Projects</h2>
@@ -177,10 +274,75 @@
         </div>
 
     </section>
+   
+   
+<!-- SERVICES SECTION -->
+<section id="services" class="services-section">
+
+    <h2>Our Services</h2>
+
+    <p class="services-intro">
+        We provide services designed to support
+        individuals and communities.
+    </p>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <div class="service-icon">🎓</div>
+            <h3>Educational Support</h3>
+            <p>
+                Providing educational information
+                and learning resources.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Digital Solutions</h3>
+            <p>
+                Using technology to solve everyday
+                challenges.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">👥</div>
+            <h3>Consultation</h3>
+            <p>
+                Offering guidance and professional
+                support.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💡</div>
+            <h3>Research & Innovation</h3>
+            <p>
+                Supporting research, creativity
+                and new ideas.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🤝</div>
+            <h3>Community Engagement</h3>
+            <p>
+                Encouraging participation in
+                community development.
+            </p>
+        </div>
+
+    </div>
+
+</section>
 
 
-    <!-- TEAM SECTION -->
+     <!-- TEAM SECTION -->
     <section id="team" class="section searchable">
+        <div class="about-image">
+            <img src="image22.jpg" alt="Our Organization">
+        </div>
 
         <h2>Meet Our Team</h2>
 
@@ -215,78 +377,107 @@
 
     </section>
 
+  
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
 
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="section searchable">
+    <h2>Contact Us</h2>
 
-        <h2>Contact Us</h2>
+    <p class="contact-intro">
+        We would love to hear from you.
+        Get in touch with us for more information,
+        inquiries or collaboration.
+    </p>
 
-        <p class="section-description">
-            Have an idea, question or innovation project?
-            Get in touch with our community.
-        </p>
+    <div class="contact-container">
+         <div class="contact-image">
+            <img src="IMG-20260619-WA0009.jpg"
+                 alt="TEKU University Students">
+        </div>
 
-        <form id="contactForm" class="contact-form">
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-info">
 
-            <label for="name">Full Name</label>
-            <input
-                type="text"
-                id="name"
-                placeholder="Enter your full name"
-                required>
+            <h3>Get In Touch</h3>
 
-            <label for="email">Email Address</label>
-            <input
-                type="email"
-                id="email"
-                placeholder="Enter your email"
-                required>
+            <div class="contact-item">
+                <span>📞</span>
+                <div>
+                    <h4>Phone Number</h4>
+                    <a href="tel:0740489835">0740489835</a>
+                </div>
+            </div>
 
-            <label for="subject">Subject</label>
-            <input
-                type="text"
-                id="subject"
-                placeholder="Enter message subject"
-                required>
+            <div class="contact-item">
+                <span>✉️</span>
+                <div>
+                    <h4>Email Address</h4>
+                    <a href="mailto:kelvinsungura2005@gmail.com">
+                        kelvinsungura2005@gmail.com
+                    </a>
+                </div>
+            </div>
 
-            <label for="message">Your Message</label>
-            <textarea
-                id="message"
-                rows="5"
-                placeholder="Write your message here..."
-                required></textarea>
+            <div class="contact-item">
+                <span>📍</span>
+                <div>
+                    <h4>Location</h4>
+                    <p>Mbeya, Tanzania</p>
+                </div>
+            </div>
 
-            <button type="submit" class="main-btn">
-                Send Message
-            </button>
+            <div class="contact-social">
+                <h4>Connect With Us</h4>
+                <a href="https://wa.me/255740489835"
+                   target="_blank">WhatsApp</a>
+            </div>
 
-        </form>
-
-    </section>
-
-
-    <!-- NOTIFICATION -->
-    <div id="notification" class="notification"
-        role="status" aria-live="polite"></div>
-
-
-    <!-- FOOTER -->
-    <footer>
-
-        <h3>Teku Innovation Hub</h3>
-
-        <p>Innovating Tomorrow, Today.</p>
-
-        <p>
-            &copy; <span id="year"></span>
-            Teku Innovation Hub. All Rights Reserved.
-        </p>
-
-    </footer>
+        </div>
 
 
-    <!-- JAVASCRIPT -->
-    <script src="script.js"></script>
+        <!-- CONTACT FORM -->
+        <div class="contact-form-box">
+
+            <h3>Send Us a Message</h3>
+
+            <form action="#" method="post">
+
+                <input type="text"
+                       placeholder="Your Full Name"
+                       required>
+
+                <input type="email"
+                       placeholder="Your Email Address"
+                       required>
+
+                <input type="text"
+                       placeholder="Subject"
+                       required>
+
+                <textarea placeholder="Write Your Message..."
+                          required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+  <!--FOOTER-->
+  
+<footer class="footer">
+    <p>&copy; 2026 TEKU UNIVERSITY. All Rights Reserved.</p>
+
+    <p>Developed by <strong>VISION GROUP</strong></p>
+</footer>
 
 </body>
 </html>
