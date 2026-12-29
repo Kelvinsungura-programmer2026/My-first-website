@@ -7,7 +7,7 @@ function showMessage() {
   alert("javascript connected successfully !");
 }
 
-const images = ["image1.png", "image22.jpg", "image3.jpg", "image44.jpg"];
+const images = ["image1.png", "image22.jpg", "image44.jpg"];
 let currentIndex = 0;
 const slideImage = document.querySelector("#slideImage");
 
