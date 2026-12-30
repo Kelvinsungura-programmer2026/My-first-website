@@ -48,7 +48,9 @@
     }
 }
 /* HEADER */
-
+h1 {
+    color: white !important;
+}
 .main-header {
     background: #172653;
     padding: 20px 5%;
