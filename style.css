@@ -17,7 +17,7 @@
     --border: #e2e8f0;
 }
 /* TOP HEADER*/
-.top-header {
+/*.top-header {
     background-color: #172554;
     padding: 15px 30px;
     display: flex;
@@ -30,7 +30,7 @@
     text-decoration: none;
     font-size: 24px;
     font-weight: bold;
-}
+}*/
 
 .cap-icon {
     display: inline-block;
@@ -47,7 +47,152 @@
         transform: rotate(-15deg);
     }
 }
+/* HEADER */
 
+.main-header {
+    background: #172653;
+    padding: 20px 5%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+}
+
+.brand h1 {
+    color: white;
+    font-size: 30px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.header-email {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.header-email:hover {
+    color: #ffd700;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    background: #087f7e;
+    padding: 0 5%;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 20px 0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffd700;
+}
+
+
+/* MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    .main-header {
+        padding: 15px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .brand {
+        gap: 10px;
+    }
+
+   
+    }
+
+    .brand h1 {
+        font-size: 21px;
+        white-space: normal;
+    }
+
+    .header-email {
+        font-size: 14px;
+    }
+
+    .navbar {
+        padding: 8px 15px;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 13px 10px;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        font-size: 16px;
+    }
+
+}
 
 
 /* GENERAL SECTIONS */
