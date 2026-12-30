@@ -193,7 +193,20 @@
     }
 
 }
+/* PC AND LAPTOP */
+@media screen and (min-width: 769px) {
+    .menu-toggle {
+        display: none !important;
+    }
 
+    .nav-links {
+        display: flex !important;
+        flex-direction: row;
+        gap: 25px;
+        position: static;
+        width: auto;
+    }
+}
 
 /* GENERAL SECTIONS */
 
